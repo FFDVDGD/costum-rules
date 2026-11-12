@@ -32,11 +32,3 @@ DOMAIN-SUFFIX,prod.mcdn.robertsspaceindustries.com
 DOMAIN,kan.waiguotai.top
 IP-CIDR,8.155.136.192/32,no-resolve
 DOMAIN,cn.archive.ubuntu.com
-#
-DOMAIN,stun.hot-chilli.net
-DOMAIN,stun.fitauto.ru
-DOMAIN,fwa.lifesizecloud.com
-DOMAIN,global.turn.twilio.com
-DOMAIN,turn.cloudflare.com
-DOMAIN,stun.voip.blackberry.com
-DOMAIN,stun.radiojar.com
